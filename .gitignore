@@ -1,0 +1,7 @@
+bin/
+*.log
+*.old
+*.bak*
+*.pdb
+*.obj
+.vs/
